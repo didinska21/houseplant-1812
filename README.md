@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1) [![rank](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/didinska21/houseplant-1812/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1) [![reward](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/didinska21/houseplant-1812/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
 
-A single-sentence excuse (173 characters) from a houseplant that died while its owner was on holiday, written by a stdlib-only Python program.
+A single-sentence excuse (174 characters) from a houseplant that died while its owner was on holiday, written by a stdlib-only Python program.
 
 ## Run
 
@@ -18,8 +18,8 @@ cat /output/entry.txt
 
 The sentence is built as a measured review with a verdict, the pattern that
 wins this kind of excuse: a 1/5 rating up front, countable evidence in the
-middle (nine days, zero water, one sticky note), and a petty transfer of
-custody as the final-clause punch, landing on the small concrete object —
-the neighbour's watering can. The plant speaks in its own wounded voice,
+middle (nine days, zero water, one sticky note), and a petty final-clause
+punch: the plant has listed the windowsill on Airbnb, and the neighbour
+with a watering can checks in Friday. The plant speaks in its own wounded voice,
 there are no stock plant puns, and the whole case is pleaded in one clean
 sentence with no links, account names or personal details.
