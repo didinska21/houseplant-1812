@@ -1,7 +1,10 @@
 """Write the competition entry to /output/entry.txt (stdlib only)."""
 import os
 
-ENTRY = "Rating this holiday 1/5: nine days, zero water, one sticky note saying 'water me.' I've listed your windowsill on Airbnb — the neighbour with a watering can checks in Friday."
+ENTRY = (
+    "Rating this holiday 1/5: nine days, zero water, one sticky note saying 'water me.' "
+    "I've listed your windowsill on Airbnb — the neighbour with a watering can checks in Friday."
+)
 
 
 def main():
